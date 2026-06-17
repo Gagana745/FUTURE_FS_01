@@ -1,0 +1,27 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#38bdf8;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial; margin:0; background:linear-gradient(180deg,#071025 0%, #0b1220 100%); color:#e6eef6}
+.container{max-width:1000px;margin:0 auto;padding:2rem}
+.site-header{background:rgba(255,255,255,0.02);backdrop-filter:blur(6px);position:sticky;top:0;z-index:20}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.brand{margin:0;font-size:1.1rem}
+nav a{color:var(--muted);margin-left:1rem;text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{padding:6rem 0;text-align:center}
+.hero h2{font-size:2rem;margin:0 0 0.5rem}
+.btn{display:inline-block;background:var(--accent);color:#042028;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;margin-right:0.5rem}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.section{padding:4rem 0}
+.section.alt{background:rgba(255,255,255,0.01)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:8px}
+.contact-form{display:grid;gap:0.75rem;max-width:600px}
+.contact-form input,.contact-form textarea{width:100%;padding:0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+button{background:var(--accent);border:none;padding:0.6rem 1rem;border-radius:6px;color:#042028}
+.status{color:var(--muted);font-size:0.9rem}
+@media(min-width:700px){.hero h2{font-size:2.8rem}}
